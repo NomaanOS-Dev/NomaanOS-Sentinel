@@ -7,7 +7,7 @@ describe('Structured Logging Redaction', () => {
       username: 'analyst_01',
       password: 'super_secret_password_123',
       nested: {
-        api_key: 'sk-1234567890abcdef',
+        api_key: 'FAKE_TEST_API_KEY',
         token: 'jwt.token.here',
         database_url: 'postgresql://admin:secret@db:5432/db',
         safeProperty: 'normal_value',

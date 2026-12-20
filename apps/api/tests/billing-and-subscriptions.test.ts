@@ -224,7 +224,7 @@ describe('Billing, Subscriptions, Quotas, and Razorpay Integration', () => {
 
   it('6. should verify Razorpay checkout signatures correctly and reject forged signatures', async () => {
     const owner = await makeUser('razor_verify');
-    const secret = 'test_razorpay_secret_12345';
+    const secret = 'FAKE_TEST_SECRET';
     // Temporarily configure test secret
     config.razorpay.keySecret = secret;
 

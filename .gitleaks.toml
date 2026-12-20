@@ -1,0 +1,10 @@
+title = "NomaanOS Sentinel gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Test files contain intentional fake credentials and redaction fixtures"
+paths = [
+  '''(?i).*\/tests\/.*''',
+]

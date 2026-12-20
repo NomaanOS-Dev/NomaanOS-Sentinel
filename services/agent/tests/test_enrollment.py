@@ -50,7 +50,7 @@ def test_enroll_agent_success(tmp_path, monkeypatch):
     monkeypatch.setattr("urllib.request.urlopen", mock_urlopen)
 
     result = enroll_agent(
-        token="sentinel_enroll_valid123",
+        token="FAKE_TEST_TOKEN",
         api_url="http://localhost:4000",
         credentials_path=str(cred_file),
     )
